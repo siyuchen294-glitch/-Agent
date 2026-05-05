@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# 虚拟环境
+venv/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+
+# 实验输出（本地生成，不提交）
+output/*.json
+
+# 实验原始图像（体积大，单独管理）
+*.jpg
+*.png
+!demo_*.jpg
+!demo_*.png
+
+# 系统文件
+.DS_Store
+Thumbs.db
